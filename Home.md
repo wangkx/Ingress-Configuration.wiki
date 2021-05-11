@@ -39,42 +39,39 @@ https://wiki.hpccsystems.com/display/hpcc/Ingress+Configuration
     * https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nginx-ingress-with-cert-manager-on-digitalocean-kubernetes
   * Traffic splitting based on the header, cookie, or service weight
     * https://intl.cloud.tencent.com/document/product/457/38413
-	Blue-green deployment
-https://semaphoreci.com/blog/continuous-blue-green-deployments-with-kubernetes
-	TLS?
-	Ingress Class and default Ingress Class?
-	Update Ingress?
+  * Blue-green deployment
+    * https://semaphoreci.com/blog/continuous-blue-green-deployments-with-kubernetes
+  * TLS?
+  * Ingress Class and default Ingress Class?
+  * Update Ingress?
+* Test HPCC functionalities
+  * Check Activity 
+  * Run ECL
+  * Check ECL WUs
+  * Upload Files
+  * Spray Files
+  * Check DFU WUs
+  * Despray Files
+  * Create Queries
+  * Check Queries
+  * Create Package Maps
+  * Check Package Maps
+* Identify any limitation of HPCC Systems Cloud with Ingress.
+* Log the test processes and results.
+6. Write some guidelines for how to use Ingress in HPCC Systems service.
+* Installation pre-requests
+* How to install and configure?
+* How to test?
+7. Prepare for the tech talk and the poster
+* A table to list all ingress controllers and routing patterns tested for AKS and AWS
+* PPTs
+* poster
 
-o	Test HPCC functionalities
-	Check Activity 
-	Run ECL
-	Check ECL WUs
-	Upload Files
-	Spray Files
-	Check DFU WUs
-	Despray Files
-	Create Queries
-	Check Queries
-	Create Package Maps
-	Check Package Maps
-
-o	Identify any limitation of HPCC Systems Cloud with Ingress.
-o	Log the test processes and results
-6.	Write some guidelines for how to use Ingress in HPCC Systems service.
-o	Installation pre-requests
-o	How to install and configure
-o	How to test
-7.	Prepare for the tech talk and the poster
-o	A table to list all ingress controllers and routing patterns tested for AKS and AWS
-o	PPTs
-o	poster
-
-Weekly schedules:
-
-•	Week 1: activity #1, #2, #3.
-•	Week 2-3: activity #4 and #5 for one or two Ingress controllers.
-•	Week 4: activity #6 for the Ingress controllers in week 2.
-•	Week 5-8: activity #4-6 for other Ingress controllers.
-•	Week 9-10: makeup tests, finalize guidelines, and activity #7.
-•	Week 11: backup
+### Weekly schedules:
+* Week 1: activity #1, #2, #3.
+* Week 2-3: activity #4 and #5 for one or two Ingress controllers.
+* Week 4: activity #6 for the Ingress controllers in week 2.
+* Week 5-8: activity #4-6 for other Ingress controllers.
+* Week 9-10: makeup tests, finalize guidelines, and activity #7.
+* Week 11-: backup
 
