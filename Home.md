@@ -12,13 +12,13 @@ https://wiki.hpccsystems.com/display/hpcc/Ingress+Configuration
   * Quickly go through the website to get basic concepts about Cloud Computing: https://en.wikipedia.org/wiki/Cloud_computing
 * HPCC components running on major Cloud Computing platforms
   * Quickly go through the website to get basic concepts: https://hpccsystems.com/blog/path-to-cloud
-* What is Ingress and which major Ingress Controllers
+* Ingress and major Ingress Controllers
   * https://kubernetes.io/docs/concepts/services-networking/ingress/
   * https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/
 * Which functionalities does Ingress have? 
 3. Hands on
 * Create a GitHub project for Ingress Configuration
-* How to deploy HPCC Systems on major Cloud Computing platforms
+* How to deploy HPCC Systems on major Cloud Computing platforms?
   * https://d2wulyp08c6njk.cloudfront.net/releases/CE-Candidate-7.4.8/docs/EN_US/Installing_and_RunningTheHPCCPlatform_EN_US-7.4.8-1.pdf
 * Try ECLWatch and learn more ECL
   * https://cdn.hpccsystems.com/releases/CE-Candidate-8.0.10/docs/EN_US/The_ECL_Watch_Manual_EN_US-8.0.10-1.pdf
@@ -30,7 +30,7 @@ https://wiki.hpccsystems.com/display/hpcc/Ingress+Configuration
 * nginx on local Docker Desktop and Azure Kubernetes Service (AKS)
   * https://kubernetes.github.io/ingress-nginx/
   * https://kubernetes.github.io/ingress-nginx/deploy/#docker-desktop
-* AWS, GCE, Istio, Ambassador, HAProxy, Kong, etc.
+* other Ingress controllers: AWS, GCE, Istio, Ambassador, HAProxy, Kong, etc.
   * https://semaphoreci.com/blog/continuous-blue-green-deployments-with-kubernetes
 5. Test HPCC system using Ingress
 * Test various Ingress functionalities
