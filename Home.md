@@ -6,8 +6,10 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
 1. Learn basics of HPCC
 * HPCC Functionalities and Components
   * Quickly go through the website to get basic concepts about HPCC Systems: https://d2wulyp08c6njk.cloudfront.net/whitepapers/wp_introduction_HPCC.pdf 
-* ECL Language
-  * Quickly go through page 1-89 to get the idea about ECL: https://cdn.hpccsystems.com/releases/CE-Candidate-8.0.10/docs/EN_US/ECLLanguageReference_EN_US-8.0.10-1.pdf 
+* ECL Language: learn the language through the following ECL scripts using the ECL Language Reference
+  * Script 1: https://github.com/wangkx/Ingress-Configuration/blob/main/ecl/httpcall.ecl
+  * Script 2: https://github.com/wangkx/Ingress-Configuration/blob/main/ecl/soap_call.ecl
+  * ECL Language Reference: https://cdn.hpccsystems.com/releases/CE-Candidate-8.0.10/docs/EN_US/ECLLanguageReference_EN_US-8.0.10-1.pdf 
 2. Learn HPCC on Cloud Computing
 * Cloud computing concept and major Cloud Computing platforms
   * Quickly go through the website to get basic concepts about Cloud Computing: https://en.wikipedia.org/wiki/Cloud_computing
@@ -20,8 +22,8 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
 3. Hands on
 * Create a GitHub project for Ingress Configuration
 * How to deploy HPCC Systems on major Cloud Computing platforms?
-  * https://d2wulyp08c6njk.cloudfront.net/releases/CE-Candidate-7.4.8/docs/EN_US/Installing_and_RunningTheHPCCPlatform_EN_US-7.4.8-1.pdf
-* Try ECLWatch and learn more ECL
+  * https://cdn.hpccsystems.com/releases/CE-Candidate-8.0.10/docs/EN_US/Containerized_HPCC_Systems_Platform_EN_US-8.0.10-1.pdf
+* Try ECLWatch and run ECL
   * https://cdn.hpccsystems.com/releases/CE-Candidate-8.0.10/docs/EN_US/The_ECL_Watch_Manual_EN_US-8.0.10-1.pdf
   * https://github.com/wangkx/Ingress-Configuration/blob/main/ecl/httpcall.ecl
   * https://github.com/wangkx/Ingress-Configuration/blob/main/ecl/soap_call.ecl
