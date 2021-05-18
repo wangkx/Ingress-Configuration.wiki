@@ -73,10 +73,10 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
 * poster
 
 ### Weekly schedules:
-* Week 1: activity #1, #2, #3.
-* Week 2-3: activity #4 and #5 for one or two Ingress controllers.
-* Week 4: activity #6 for the Ingress controllers in week 2.
-* Week 5-8: activity #4-6 for other Ingress controllers.
-* Week 9-10: makeup tests, finalize guidelines, and activity #7.
-* Week 11-: backup
+* Week 1-2: activity #1, #2, #3.
+* Week 3-4: activity #4 and #5 for one or two Ingress controllers.
+* Week 5: activity #6 for the Ingress controllers in week 3-4.
+* Week 6-9: activity #4-6 for other Ingress controllers.
+* Week 10-11: makeup tests, finalize guidelines, and activity #7.
+* Week 12: backup
 
