@@ -15,7 +15,7 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
 * Cloud computing concept and major Cloud Computing platforms
   * Quickly go through the website to get basic concepts about Cloud Computing: https://en.wikipedia.org/wiki/Cloud_computing
 * HPCC components running on major Cloud Computing platforms
-  * Quickly go through the website to get basic concepts: https://hpccsystems.com/blog/path-to-cloud
+  * Quickly go through the website to get basic concepts: https://cdn.hpccsystems.com/releases/CE-Candidate-8.0.10/docs/EN_US/Containerized_HPCC_Systems_Platform_EN_US-8.0.10-1.pdf
 * Ingress and major Ingress Controllers
   * https://kubernetes.io/docs/concepts/services-networking/ingress/
   * https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/
