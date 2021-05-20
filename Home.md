@@ -26,7 +26,6 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
   * https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/
 * Which functionalities does Ingress have? 
 3. Hands on
-* Create a JIRA account: https://track.hpccsystems.com/
 * Create a GitHub project for Ingress Configuration: https://github.com/
 * How to deploy HPCC Systems on major Cloud Computing platforms?
   * https://cdn.hpccsystems.com/releases/CE-Candidate-8.0.10/docs/EN_US/Containerized_HPCC_Systems_Platform_EN_US-8.0.10-1.pdf
