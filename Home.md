@@ -3,28 +3,28 @@ Welcome to the Ingress-Configuration wiki!
 This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hpcc/Ingress+Configuration
 
 ### Possible activities:
-1. Learn basics of HPCC
+1. Learn Cloud computing
+* Cloud computing concept and major Cloud Computing platforms
+  * Quickly go through the website to get basic concepts about Cloud Computing: https://en.wikipedia.org/wiki/Cloud_computing
+* Learn Docker, Kubernetes and HELM
+  * Quickly go through the website to get basic concepts
+    https://www.docker.com/
+    https://kubernetes.io/
+    https://helm.sh/
+2. Learn HPCC on Cloud Computing
 * HPCC Functionalities and Components
   * Quickly go through the website to get basic concepts about HPCC Systems: https://d2wulyp08c6njk.cloudfront.net/whitepapers/wp_introduction_HPCC.pdf 
+* HPCC components running on major Cloud Computing platforms
+  * Quickly go through the website to get basic concepts: https://cdn.hpccsystems.com/releases/CE-Candidate-
 * ECL Language: learn the language through the following ECL scripts using the ECL Language Reference
   * Script 1: https://github.com/wangkx/Ingress-Configuration/blob/main/ecl/sample.ecl
   * Script 2: https://github.com/wangkx/Ingress-Configuration/blob/main/ecl/httpcall.ecl
   * Script 3: https://github.com/wangkx/Ingress-Configuration/blob/main/ecl/soap_call.ecl
   * ECL Language Reference: https://cdn.hpccsystems.com/releases/CE-Candidate-8.0.10/docs/EN_US/ECLLanguageReference_EN_US-8.0.10-1.pdf 
-2. Learn HPCC on Cloud Computing
-* Cloud computing concept and major Cloud Computing platforms
-  * Quickly go through the website to get basic concepts about Cloud Computing: https://en.wikipedia.org/wiki/Cloud_computing
-* Learn Docker, Kubernates and HELM
-  * Quickly go through the website to get basic concepts
-    https://www.docker.com/
-    https://kubernetes.io/
-    https://helm.sh/
-* HPCC components running on major Cloud Computing platforms
-  * Quickly go through the website to get basic concepts: https://cdn.hpccsystems.com/releases/CE-Candidate-8.0.10/docs/EN_US/Containerized_HPCC_Systems_Platform_EN_US-8.0.10-1.pdf
-* Ingress and major Ingress Controllers
+8.0.10/docs/EN_US/Containerized_HPCC_Systems_Platform_EN_US-8.0.10-1.pdf
+* Ingress and major Ingress Controllers. Which functionalities does Ingress have? 
   * https://kubernetes.io/docs/concepts/services-networking/ingress/
   * https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/
-* Which functionalities does Ingress have? 
 3. Hands on
 * Create a GitHub project for Ingress Configuration: https://github.com/
 * How to deploy HPCC Systems on major Cloud Computing platforms?
