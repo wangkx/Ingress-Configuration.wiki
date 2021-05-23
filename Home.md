@@ -93,8 +93,8 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
 3. Hands on
 * Create a GitHub project for Ingress Configuration: https://github.com/
 * How to deploy HPCC Systems on major Cloud Computing platforms?
-  Install Docker Desktop (4-8h)
-  Install HPCC (4h)
+  * Install Docker Desktop (4-8h)
+  * Install HPCC (4h)
 
 2. Learn HPCC on Cloud Computing
 * ECL Language (4-6h)
