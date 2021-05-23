@@ -3,7 +3,7 @@ Welcome to the Ingress-Configuration wiki!
 This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hpcc/Ingress+Configuration
 
 ### Possible activities:
-1. Learn Cloud computing
+1. Learn Cloud computing 
 * Cloud computing concept and major Cloud Computing platforms
   * Quickly go through the website to get basic concepts about Cloud Computing: https://en.wikipedia.org/wiki/Cloud_computing
 * Learn Docker, Kubernetes and HELM
