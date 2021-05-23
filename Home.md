@@ -21,7 +21,6 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
   * Script 2: https://github.com/wangkx/Ingress-Configuration/blob/main/ecl/httpcall.ecl
   * Script 3: https://github.com/wangkx/Ingress-Configuration/blob/main/ecl/soap_call.ecl
   * ECL Language Reference: https://cdn.hpccsystems.com/releases/CE-Candidate-8.0.10/docs/EN_US/ECLLanguageReference_EN_US-8.0.10-1.pdf 
-8.0.10/docs/EN_US/Containerized_HPCC_Systems_Platform_EN_US-8.0.10-1.pdf
 * Ingress and major Ingress Controllers. Which functionalities does Ingress have? 
   * https://kubernetes.io/docs/concepts/services-networking/ingress/
   * https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/
@@ -83,4 +82,28 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
 * Week 6-9: activity #4-6 for other Ingress controllers.
 * Week 10-11: makeup tests, finalize guidelines, and activity #7.
 * Week 12: backup
+
+### Time line and estimate:
+1. Learn Cloud computing (4-6h)
+* Cloud computing concept and major Cloud Computing platforms
+* Learn Docker, Kubernetes and HELM
+2. Learn HPCC on Cloud Computing
+* HPCC Functionalities and Components (4-6h)
+* HPCC components running on major Cloud Computing platforms (4h)
+3. Hands on
+* Create a GitHub project for Ingress Configuration: https://github.com/
+* How to deploy HPCC Systems on major Cloud Computing platforms?
+    Install Docker Desktop (4-8h)
+    Install HPCC (4h)
+
+2. Learn HPCC on Cloud Computing
+* ECL Language (4-6h)
+3. Hands on
+* Try ECLWatch and run ECL (4-6h)
+
+2. Learn HPCC on Cloud Computing
+* Ingress and major Ingress Controllers. Which functionalities does Ingress have? (8-10h)
+3. Hands on
+* Learn Linux scripts (4-6h)
+
 
