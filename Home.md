@@ -15,7 +15,7 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
 * HPCC Functionalities and Components
   * Quickly go through the website to get basic concepts about HPCC Systems: https://d2wulyp08c6njk.cloudfront.net/whitepapers/wp_introduction_HPCC.pdf 
 * HPCC components running on major Cloud Computing platforms
-  * Quickly go through the website to get basic concepts: https://cdn.hpccsystems.com/releases/CE-Candidate-
+  * Quickly go through the website to get basic concepts: https://cdn.hpccsystems.com/releases/CE-Candidate-8.0.10/docs/EN_US/Containerized_HPCC_Systems_Platform_EN_US-8.0.10-1.pdf
 * ECL Language: learn the language through the following ECL scripts using the ECL Language Reference
   * Script 1: https://github.com/wangkx/Ingress-Configuration/blob/main/ecl/sample.ecl
   * Script 2: https://github.com/wangkx/Ingress-Configuration/blob/main/ecl/httpcall.ecl
