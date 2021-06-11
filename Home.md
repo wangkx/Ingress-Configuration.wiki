@@ -45,7 +45,7 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
   * Traffic splitting based on the hosts and paths (path types)
     * https://kubernetes.github.io/ingress-nginx/user-guide/basic-usage/
     * https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nginx-ingress-with-cert-manager-on-digitalocean-kubernetes
-  * https://docs.microsoft.com/en-us/azure/aks/ingress-basic
+    * https://docs.microsoft.com/en-us/azure/aks/ingress-basic
   * Traffic splitting based on the header, cookie, or service weight
     * https://intl.cloud.tencent.com/document/product/457/38413
   * Blue-green deployment
