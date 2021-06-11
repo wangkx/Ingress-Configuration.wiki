@@ -50,7 +50,8 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
     * https://intl.cloud.tencent.com/document/product/457/38413
   * Blue-green deployment
     * https://semaphoreci.com/blog/continuous-blue-green-deployments-with-kubernetes
-  * TLS?
+  * TLS? TLS termination?
+  * Reverse proxy?
   * Ingress Class and default Ingress Class?
   * Update Ingress?
 * Test HPCC functionalities
