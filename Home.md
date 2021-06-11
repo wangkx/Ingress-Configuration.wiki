@@ -38,6 +38,7 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
 * nginx on local Docker Desktop and Azure Kubernetes Service (AKS)
   * https://kubernetes.github.io/ingress-nginx/
   * https://kubernetes.github.io/ingress-nginx/deploy/#docker-desktop
+  * https://docs.microsoft.com/en-us/azure/aks/ingress-basic
 * other Ingress controllers: AWS, GCE, Istio, Ambassador, HAProxy, Kong, etc.
   * https://semaphoreci.com/blog/continuous-blue-green-deployments-with-kubernetes
 5. Test HPCC system using Ingress
