@@ -111,8 +111,8 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
 ### Documents:
 1. Home page of Amy's project
 2. Deployment
-2.1 Deploy_HPCC.ipynb: 1st round review (7/28)
-2.2 Helm install.ipynb: 1st round review (7/28), revised (7/28) and better 
+* Deploy_HPCC.ipynb: 1st round review (7/28)
+* Helm install.ipynb: 1st round review (7/28), revised (7/28) and better 
 2.3 Install HAProxy.ipynb: 1st round review (7/28)
 2.4 Install_cert-manager.ipynb: 1st round review (7/28)
 2.5 nginx_deployment.ipynb: 1st round review (7/28)
