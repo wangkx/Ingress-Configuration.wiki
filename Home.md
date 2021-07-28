@@ -108,4 +108,31 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
 3. Hands on
 * Learn Linux scripts (4-6h)
 
+### Documents:
+1. Home page of Amy's project
+2. Deployment
+2.1 Deploy_HPCC.ipynb: 1st round review (7/28)
+2.2 Helm install.ipynb: 1st round review (7/28), revised (7/28) and better 
+2.3 Install HAProxy.ipynb: 1st round review (7/28)
+2.4 Install_cert-manager.ipynb: 1st round review (7/28)
+2.5 nginx_deployment.ipynb: 1st round review (7/28)
+2.6 New ?
+3. Nginx: add - Nginx to the folder name
+3.1 Traffic routing.ipynb: revised (7/28) and better, in 2nd review
+3.2 Nginx_BasicAuth.ipynb: 1st round review (7/28)
+3.3 HTTP-App-Routing.md
+3.4 OwnTLScert.ipynb
+3.5 TLSstatic.ipynb
+3.6 TLS_DynamicIP.ipynb
+3.7 TLS-termination.md
+3.8 HPCC_TLS.ipynb (rewrite)
 
+4. HAProxy
+4.1 Traffic routing.ipynb: revised (7/28) and better
+4.2 Nginx_BasicAuth.ipynb: 1st round review (7/28)
+4.3 
+4.4 OwnCert_HAProxy.ipynb
+4.5 TLSstatic-HAProxy.ipynb
+4.6 Dynamic HAProxy.ipynb
+4.7 
+4.8 HAProxy_rewrite.ipynb
