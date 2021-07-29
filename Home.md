@@ -111,11 +111,11 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
 ### Documents:
 1. Home page of Amy's project
 2. Deployment
-* Deploy_HPCC.ipynb: 1st round review (7/28)
+* Deploy_HPCC.ipynb: 1st round review (7/28), revised (7/28) and better 
 * Helm install.ipynb: 1st round review (7/28), revised (7/28) and better 
-* Install HAProxy.ipynb: 1st round review (7/28)
-* Install_cert-manager.ipynb: 1st round review (7/28)
-* nginx_deployment.ipynb: 1st round review (7/28)
+* Install HAProxy.ipynb: 1st round review (7/28), revised (7/28) and better
+* Install_cert-manager.ipynb: 1st round review (7/28), revised (7/28) and better 
+* nginx_deployment.ipynb: 1st round review (7/28), revised (7/28) and better
 * New ?
 3. Nginx: add - Nginx to the folder name
 * Traffic routing.ipynb: revised (7/28) and better, in 2nd review
