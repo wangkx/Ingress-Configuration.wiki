@@ -119,7 +119,7 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
 * New ?
 3. Nginx: add - Nginx to the folder name
 * Traffic routing.ipynb: revised (7/28) and better, in 2nd review
-* Nginx_BasicAuth.ipynb: 1st round review (7/28)
+* Nginx_BasicAuth.ipynb: 1st round review (7/28), revised (7/29) and better
 * HTTP-App-Routing.md
 * OwnTLScert.ipynb
 * TLSstatic.ipynb
@@ -128,7 +128,7 @@ This project is for 2021 Intern Project: https://wiki.hpccsystems.com/display/hp
 * HPCC_TLS.ipynb (rewrite)
 4. HAProxy
 * Traffic routing.ipynb: revised (7/28) and better
-* Nginx_BasicAuth.ipynb: 1st round review (7/28)
+* Nginx_BasicAuth.ipynb: 1st round review (7/28), revised (7/29) and better
 * HTTP-App-Routing?
 * OwnCert_HAProxy.ipynb
 * TLSstatic-HAProxy.ipynb
